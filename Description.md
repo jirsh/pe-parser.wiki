@@ -1,0 +1,1 @@
+This library is for parsing Poratable Executable binaries on Node.JS.
